@@ -1,0 +1,70 @@
+Patient admission records from a large hospital in USA.
+
+The dataset captures patient demographics, admission details, vital signs,
+lab values, clinical metrics, and insurance information.
+
+- patient_id - unique patient identifier
+- age - patient age at admission
+- gender - M / F
+
+- admission_type - Elective / Urgent / Emergency / Trauma
+- primary_diagnosis - Orthopedic / Gastrointestinal / Respiratory /
+                      Cardiovascular / Neurological
+- hospital_department - Pediatrics / General Medicine / Emergency /
+                        Cardiology / Surgery / ICU
+- length_of_stay - total days in hospital
+
+- systolic_bp - systolic blood pressure at admission (mmHg)
+- diastolic_bp - diastolic blood pressure at admission (mmHg)
+- heart_rate - heart rate at admission (BPM)
+- temperature - body temperature at admission (°C)
+
+- hemoglobin - hemoglobin level from blood panel (g/dL)
+- creatinine - creatinine level from blood panel (mg/dL)
+- glucose - blood glucose level (mg/dL)
+
+- comorbidity_count - number of comorbid conditions
+- medication_count - number of active medications
+
+- insurance_type - Self-Pay / Other / Private / Medicaid / Medicare
+
+- admission_date - date of hospital admission
+- discharge_date - date of hospital discharge
+
+- readmission_risk - 0 / 1 / 2 (low / medium / high)
+
+
+Can you build a model that predicts patients readmission risk within 30 days?
+Which performance metric matters most, the overall accuracy or catching the
+high-risk patients? Does the readmission risk differ across certain diagnosis
+categories and departments?
+
+
+Additional notes
+----------------
+
+Most of the patients have a low readmission risk level and undergo
+a standard discharge and a routing follow-up. At the medium risk level
+the discharge typically requires more planning. Patients with a high
+readmission risk might need a post-discharge intervention, and that
+drives up the hospital costs.
+
+Medicare and Medicaid are federal programmes. Medicare cover patients 65+
+and those with a disability. Medicaid covers low-income patients. Private
+insurance is typically employer-sponsored. Self-pay describes uninsured
+patients who typically cannot afford access to post-discharge care.
+
+Including insurance type in the analysis might be a form of profiling,
+as patients would be treated differently due to their financial situation.
+On the other hand, the model might perform worse without it, and might
+miss high-risk uninsured patient. What is more ethical?
+
+The overall missing values percentage should be low. But certain clinical
+documentation will show higher rates of missing data than administrative
+or demographic records. This might reflect differences in documentation
+workflow across departments and time periods.
+
+The 2023–2024 nursing staffing crisis disproportionately affected the
+emergency department documentation. The new temporary staff training was
+short and did not cover charting practices. As a result, during the peak
+shortage months, the entry errors are likely to be higher than normal.
